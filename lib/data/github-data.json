@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T05:58:52.054Z",
+  "updatedAt": "2026-11-28T19:28:57.397Z",
   "profile": {
     "name": "Ansh Kumar",
     "login": "ansh3108",
@@ -10,63 +10,75 @@
   },
   "stats": {
     "stars": 25,
-    "forks": 2,
+    "forks": 4,
     "publicRepos": 247,
-    "totalContributions": 1093
+    "totalContributions": 1096
   },
   "languages": [
     {
       "name": "JavaScript",
-      "percentage": 41.1,
-      "count": 76
+      "percentage": 38.5,
+      "count": 85
     },
     {
       "name": "HTML",
-      "percentage": 16.2,
-      "count": 30
+      "percentage": 19,
+      "count": 42
     },
     {
       "name": "CSS",
-      "percentage": 12.4,
-      "count": 23
-    },
-    {
-      "name": "TypeScript",
-      "percentage": 8.1,
-      "count": 15
+      "percentage": 11.8,
+      "count": 26
     },
     {
       "name": "Python",
-      "percentage": 7,
-      "count": 13
+      "percentage": 8.6,
+      "count": 19
+    },
+    {
+      "name": "TypeScript",
+      "percentage": 7.2,
+      "count": 16
     },
     {
       "name": "Rust",
-      "percentage": 7,
+      "percentage": 5.9,
       "count": 13
     },
     {
       "name": "Java",
       "percentage": 3.2,
-      "count": 6
-    },
-    {
-      "name": "GLSL",
-      "percentage": 1.6,
-      "count": 3
+      "count": 7
     },
     {
       "name": "PHP",
-      "percentage": 1.1,
-      "count": 2
+      "percentage": 1.4,
+      "count": 3
     },
     {
-      "name": "Solidity",
-      "percentage": 1.1,
+      "name": "GLSL",
+      "percentage": 1.4,
+      "count": 3
+    },
+    {
+      "name": "C++",
+      "percentage": 0.9,
       "count": 2
     }
   ],
   "commits": [
+    {
+      "repo": "User-Profiles",
+      "message": "Merge pull request #9 from ansh3108/master",
+      "date": "2026-11-28T22:28:16.000+05:30",
+      "url": "https://github.com/ansh3108/User-Profiles/commit/9f2496b2fdd04087e0f7080b38e34bed7593ef9d"
+    },
+    {
+      "repo": "User-Profiles",
+      "message": "feat: refactor UserProfile struct and improve initialization logic",
+      "date": "2026-11-28T22:19:44.000+05:30",
+      "url": "https://github.com/ansh3108/User-Profiles/commit/7a45d49a31d5816deef20365e8ee4dcbc5ef42c6"
+    },
     {
       "repo": "User-Profiles",
       "message": "Merge pull request #8 from ansh3108/master",
@@ -102,18 +114,6 @@
       "message": "feat: enhance profile update test with initialization and attack simulation",
       "date": "2026-11-26T23:36:43.000+05:30",
       "url": "https://github.com/ansh3108/User-Profiles/commit/d24b5cace5811b700224c6301ce355b6b4f9a82f"
-    },
-    {
-      "repo": "User-Profiles",
-      "message": "Merge pull request #5 from ansh3108/master",
-      "date": "2026-11-25T23:18:05.000+05:30",
-      "url": "https://github.com/ansh3108/User-Profiles/commit/ada4c3cbc3fe761588e73976e89037cbb443e77b"
-    },
-    {
-      "repo": "User-Profiles",
-      "message": "Merge pull request #4 from ansh3108/master",
-      "date": "2026-11-25T23:17:42.000+05:30",
-      "url": "https://github.com/ansh3108/User-Profiles/commit/bb944fb4de5f8e0f0c1fec534aaea0c6b5ed96d5"
     }
   ],
   "contributions": [
@@ -1969,8 +1969,8 @@
     },
     {
       "date": "2026-11-28",
-      "count": 0,
-      "level": 0
+      "count": 3,
+      "level": 1
     }
   ]
 }
