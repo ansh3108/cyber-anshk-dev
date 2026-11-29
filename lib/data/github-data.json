@@ -1,33 +1,33 @@
 {
-  "updatedAt": "2026-11-29T05:12:45.901Z",
+  "updatedAt": "2026-11-29T19:52:21.100Z",
   "profile": {
     "name": "Ansh Kumar",
     "login": "ansh3108",
     "avatar_url": "https://avatars.githubusercontent.com/u/115077985?v=4",
-    "public_repos": 247,
+    "public_repos": 248,
     "bio": "Solana & AI",
     "location": "Bengaluru, India"
   },
   "stats": {
     "stars": 25,
     "forks": 4,
-    "publicRepos": 247,
-    "totalContributions": 1096
+    "publicRepos": 248,
+    "totalContributions": 1098
   },
   "languages": [
     {
       "name": "JavaScript",
-      "percentage": 38.5,
+      "percentage": 38.3,
       "count": 85
     },
     {
       "name": "HTML",
-      "percentage": 19,
+      "percentage": 18.9,
       "count": 42
     },
     {
       "name": "CSS",
-      "percentage": 11.8,
+      "percentage": 11.7,
       "count": 26
     },
     {
@@ -37,8 +37,8 @@
     },
     {
       "name": "TypeScript",
-      "percentage": 7.2,
-      "count": 16
+      "percentage": 7.7,
+      "count": 17
     },
     {
       "name": "Rust",
@@ -67,6 +67,12 @@
     }
   ],
   "commits": [
+    {
+      "repo": "deadline-bot",
+      "message": "init and setting up /deadline",
+      "date": "2026-11-29T20:02:21.000+05:30",
+      "url": "https://github.com/ansh3108/deadline-bot/commit/ff5dbbd4ed615f662446ce3544e16c962e645a24"
+    },
     {
       "repo": "User-Profiles",
       "message": "Merge pull request #9 from ansh3108/master",
@@ -108,12 +114,6 @@
       "message": "Merge pull request #6 from ansh3108/master",
       "date": "2026-11-26T23:37:19.000+05:30",
       "url": "https://github.com/ansh3108/User-Profiles/commit/b0a65bfdea8cb2b50af13f1f0c8341eabb38c30e"
-    },
-    {
-      "repo": "User-Profiles",
-      "message": "feat: enhance profile update test with initialization and attack simulation",
-      "date": "2026-11-26T23:36:43.000+05:30",
-      "url": "https://github.com/ansh3108/User-Profiles/commit/d24b5cace5811b700224c6301ce355b6b4f9a82f"
     }
   ],
   "contributions": [
@@ -1939,8 +1939,8 @@
     },
     {
       "date": "2026-11-29",
-      "count": 0,
-      "level": 0
+      "count": 2,
+      "level": 1
     }
   ]
 }
