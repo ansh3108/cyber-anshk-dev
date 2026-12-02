@@ -1,28 +1,28 @@
 {
-  "updatedAt": "2026-12-01T00:53:16.734Z",
+  "updatedAt": "2026-12-02T10:00:36.114Z",
   "profile": {
     "name": "Ansh Kumar",
     "login": "ansh3108",
     "avatar_url": "https://avatars.githubusercontent.com/u/115077985?v=4",
-    "public_repos": 248,
+    "public_repos": 249,
     "bio": "Solana & AI",
     "location": "Bengaluru, India"
   },
   "stats": {
     "stars": 25,
     "forks": 4,
-    "publicRepos": 248,
-    "totalContributions": 1098
+    "publicRepos": 249,
+    "totalContributions": 1100
   },
   "languages": [
     {
       "name": "JavaScript",
-      "percentage": 38.3,
+      "percentage": 38.1,
       "count": 85
     },
     {
       "name": "HTML",
-      "percentage": 18.9,
+      "percentage": 18.8,
       "count": 42
     },
     {
@@ -32,41 +32,47 @@
     },
     {
       "name": "Python",
-      "percentage": 8.6,
+      "percentage": 8.5,
       "count": 19
     },
     {
       "name": "TypeScript",
-      "percentage": 7.7,
+      "percentage": 7.6,
       "count": 17
     },
     {
       "name": "Rust",
-      "percentage": 5.9,
+      "percentage": 5.8,
       "count": 13
     },
     {
       "name": "Java",
-      "percentage": 3.2,
+      "percentage": 3.1,
       "count": 7
     },
     {
+      "name": "C++",
+      "percentage": 1.3,
+      "count": 3
+    },
+    {
       "name": "PHP",
-      "percentage": 1.4,
+      "percentage": 1.3,
       "count": 3
     },
     {
       "name": "GLSL",
-      "percentage": 1.4,
+      "percentage": 1.3,
       "count": 3
-    },
-    {
-      "name": "C++",
-      "percentage": 0.9,
-      "count": 2
     }
   ],
   "commits": [
+    {
+      "repo": "mirai-cpp",
+      "message": "init",
+      "date": "2026-12-01T20:22:29.000+05:30",
+      "url": "https://github.com/ansh3108/mirai-cpp/commit/990ede33ecadcaf23d1a247f99a324bf106463c5"
+    },
     {
       "repo": "deadline-bot",
       "message": "init and setting up /deadline",
@@ -108,12 +114,6 @@
       "message": "feat: implement profile length validation and error handling",
       "date": "2026-11-27T19:49:11.000+05:30",
       "url": "https://github.com/ansh3108/User-Profiles/commit/59d50d9f387e9f81037865f10ffda670c2765c64"
-    },
-    {
-      "repo": "User-Profiles",
-      "message": "Merge pull request #6 from ansh3108/master",
-      "date": "2026-11-26T23:37:19.000+05:30",
-      "url": "https://github.com/ansh3108/User-Profiles/commit/b0a65bfdea8cb2b50af13f1f0c8341eabb38c30e"
     }
   ],
   "contributions": [
@@ -1949,6 +1949,11 @@
     },
     {
       "date": "2026-12-01",
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2026-12-02",
       "count": 0,
       "level": 0
     }
