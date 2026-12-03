@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T10:00:36.114Z",
+  "updatedAt": "2026-12-03T14:22:53.811Z",
   "profile": {
     "name": "Ansh Kumar",
     "login": "ansh3108",
@@ -12,7 +12,7 @@
     "stars": 25,
     "forks": 4,
     "publicRepos": 249,
-    "totalContributions": 1100
+    "totalContributions": 1101
   },
   "languages": [
     {
@@ -68,6 +68,12 @@
   ],
   "commits": [
     {
+      "repo": "Mirai-Assignments",
+      "message": "Add files via upload",
+      "date": "2026-12-03T19:50:52.000+05:30",
+      "url": "https://github.com/ansh3108/Mirai-Assignments/commit/0f4db335ca7a677e41697f5d4fa3e8be6643b33e"
+    },
+    {
       "repo": "mirai-cpp",
       "message": "init",
       "date": "2026-12-01T20:22:29.000+05:30",
@@ -108,12 +114,6 @@
       "message": "Merge pull request #7 from ansh3108/master",
       "date": "2026-11-27T19:49:37.000+05:30",
       "url": "https://github.com/ansh3108/User-Profiles/commit/4c3e70b8bdbc4ab07731dec0e180710e7beb8f15"
-    },
-    {
-      "repo": "User-Profiles",
-      "message": "feat: implement profile length validation and error handling",
-      "date": "2026-11-27T19:49:11.000+05:30",
-      "url": "https://github.com/ansh3108/User-Profiles/commit/59d50d9f387e9f81037865f10ffda670c2765c64"
     }
   ],
   "contributions": [
@@ -1956,6 +1956,11 @@
       "date": "2026-12-02",
       "count": 0,
       "level": 0
+    },
+    {
+      "date": "2026-12-03",
+      "count": 1,
+      "level": 1
     }
   ]
 }
