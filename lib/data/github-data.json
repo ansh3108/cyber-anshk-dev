@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:48:45.397Z",
+  "updatedAt": "2026-12-06T05:29:14.306Z",
   "profile": {
     "name": "Ansh Kumar",
     "login": "ansh3108",
@@ -117,41 +117,6 @@
     }
   ],
   "contributions": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -1969,6 +1934,11 @@
     },
     {
       "date": "2026-12-05",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-06",
       "count": 0,
       "level": 0
     }
