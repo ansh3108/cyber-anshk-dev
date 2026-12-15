@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-14T03:07:22.802Z",
+  "updatedAt": "2026-12-15T14:27:59.316Z",
   "profile": {
     "name": "Ansh Kumar",
     "login": "ansh3108",
     "avatar_url": "https://avatars.githubusercontent.com/u/115077985?v=4",
-    "public_repos": 250,
+    "public_repos": 251,
     "bio": "Solana & AI",
     "location": "Bengaluru, India"
   },
   "stats": {
     "stars": 25,
     "forks": 4,
-    "publicRepos": 250,
-    "totalContributions": 1099
+    "publicRepos": 251,
+    "totalContributions": 1108
   },
   "languages": [
     {
       "name": "JavaScript",
-      "percentage": 38.1,
-      "count": 85
+      "percentage": 38.4,
+      "count": 86
     },
     {
       "name": "HTML",
@@ -27,7 +27,7 @@
     },
     {
       "name": "CSS",
-      "percentage": 11.7,
+      "percentage": 11.6,
       "count": 26
     },
     {
@@ -68,52 +68,52 @@
   ],
   "commits": [
     {
+      "repo": "StaySync",
+      "message": "Create static.yml",
+      "date": "2026-12-14T11:16:00.000+05:30",
+      "url": "https://github.com/ansh3108/StaySync/commit/5ad10788ea52ac0be15d7ce4dd043d3d6e66b0bc"
+    },
+    {
+      "repo": "StaySync",
+      "message": "Create jekyll-gh-pages.yml",
+      "date": "2026-12-14T11:15:44.000+05:30",
+      "url": "https://github.com/ansh3108/StaySync/commit/264da2247689f513418e03f54e5e2cc9ee2cd7af"
+    },
+    {
+      "repo": "StaySync",
+      "message": "chore: init",
+      "date": "2026-12-14T11:14:37.000+05:30",
+      "url": "https://github.com/ansh3108/StaySync/commit/a557b483268aa95c9befd1ab15ffb7c66c2bfe8a"
+    },
+    {
+      "repo": "Apeiron",
+      "message": "Merge pull request #6 from ansh3108/dependabot/npm_and_yarn/cross-spawn-7.1.2",
+      "date": "2026-12-14T09:54:56.000+05:30",
+      "url": "https://github.com/ansh3108/Apeiron/commit/a2d250fc4316610915a130233d1a48525ceeaac8"
+    },
+    {
+      "repo": "Zeno-Spire",
+      "message": "Merge pull request #13 from ansh3108/dependabot/npm_and_yarn/cross-spawn-7.1.2",
+      "date": "2026-12-14T09:54:32.000+05:30",
+      "url": "https://github.com/ansh3108/Zeno-Spire/commit/4eb984a296d5e74edd21ca33e17343a0bf9420be"
+    },
+    {
+      "repo": "Alchemize-Calculator",
+      "message": "Merge pull request #12 from ansh3108/dependabot/npm_and_yarn/cross-spawn-7.1.2",
+      "date": "2026-12-14T09:54:13.000+05:30",
+      "url": "https://github.com/ansh3108/Alchemize-Calculator/commit/f891b37af9f97a3027f6923ac643502b7fa76686"
+    },
+    {
+      "repo": "private-transfers",
+      "message": "Merge pull request #15 from ansh3108/dependabot/npm_and_yarn/cross-spawn-7.1.2",
+      "date": "2026-12-14T09:49:19.000+05:30",
+      "url": "https://github.com/ansh3108/private-transfers/commit/038885e43588a2c5ce65fffa74e3108cf2f85741"
+    },
+    {
       "repo": "Mirai-Assignments",
       "message": "Update index.html",
       "date": "2026-12-03T23:23:29.000+05:30",
       "url": "https://github.com/ansh3108/Mirai-Assignments/commit/f623fffbc0e5f3cfcd3cbe00ed806fad0482644d"
-    },
-    {
-      "repo": "Mirai-Assignments",
-      "message": "Add files via upload",
-      "date": "2026-12-03T19:50:52.000+05:30",
-      "url": "https://github.com/ansh3108/Mirai-Assignments/commit/0f4db335ca7a677e41697f5d4fa3e8be6643b33e"
-    },
-    {
-      "repo": "mirai-cpp",
-      "message": "init",
-      "date": "2026-12-01T20:22:29.000+05:30",
-      "url": "https://github.com/ansh3108/mirai-cpp/commit/990ede33ecadcaf23d1a247f99a324bf106463c5"
-    },
-    {
-      "repo": "deadline-bot",
-      "message": "init and setting up /deadline",
-      "date": "2026-11-29T20:02:21.000+05:30",
-      "url": "https://github.com/ansh3108/deadline-bot/commit/ff5dbbd4ed615f662446ce3544e16c962e645a24"
-    },
-    {
-      "repo": "User-Profiles",
-      "message": "Merge pull request #9 from ansh3108/master",
-      "date": "2026-11-28T22:28:16.000+05:30",
-      "url": "https://github.com/ansh3108/User-Profiles/commit/9f2496b2fdd04087e0f7080b38e34bed7593ef9d"
-    },
-    {
-      "repo": "User-Profiles",
-      "message": "feat: refactor UserProfile struct and improve initialization logic",
-      "date": "2026-11-28T22:19:44.000+05:30",
-      "url": "https://github.com/ansh3108/User-Profiles/commit/7a45d49a31d5816deef20365e8ee4dcbc5ef42c6"
-    },
-    {
-      "repo": "User-Profiles",
-      "message": "Merge pull request #8 from ansh3108/master",
-      "date": "2026-11-27T22:57:37.000+05:30",
-      "url": "https://github.com/ansh3108/User-Profiles/commit/f5a76c71f37a3b3c9670a8d09710ecd967a23192"
-    },
-    {
-      "repo": "User-Profiles",
-      "message": "feat: implement close profile functionality and corresponding test",
-      "date": "2026-11-27T22:57:05.000+05:30",
-      "url": "https://github.com/ansh3108/User-Profiles/commit/bfe280f15741584efc84b20e11aba1f2742f459c"
     }
   ],
   "contributions": [
@@ -1944,6 +1944,11 @@
     },
     {
       "date": "2026-12-14",
+      "count": 9,
+      "level": 3
+    },
+    {
+      "date": "2026-12-15",
       "count": 0,
       "level": 0
     }
