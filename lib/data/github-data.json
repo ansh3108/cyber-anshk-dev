@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T14:27:59.316Z",
+  "updatedAt": "2026-12-16T05:31:06.308Z",
   "profile": {
     "name": "Ansh Kumar",
     "login": "ansh3108",
@@ -12,7 +12,7 @@
     "stars": 25,
     "forks": 4,
     "publicRepos": 251,
-    "totalContributions": 1108
+    "totalContributions": 1113
   },
   "languages": [
     {
@@ -68,6 +68,36 @@
   ],
   "commits": [
     {
+      "repo": "site",
+      "message": "Merge pull request #33 from ansh3108/dependabot/npm_and_yarn/zod-4.6.6",
+      "date": "2026-12-15T20:03:42.000+05:30",
+      "url": "https://github.com/ansh3108/site/commit/af985ccc545c5589df4ffa5dc3e1a3cfebc2d8ca"
+    },
+    {
+      "repo": "site",
+      "message": "Merge pull request #32 from ansh3108/dependabot/npm_and_yarn/cross-spawn-7.1.2",
+      "date": "2026-12-15T20:03:31.000+05:30",
+      "url": "https://github.com/ansh3108/site/commit/bae5e1b31cbde67f5d624fd9fe3512dca855f1e1"
+    },
+    {
+      "repo": "site",
+      "message": "Merge pull request #34 from ansh3108/dependabot/npm_and_yarn/minimatch-9.0.9",
+      "date": "2026-12-15T20:03:24.000+05:30",
+      "url": "https://github.com/ansh3108/site/commit/c666b1a3637df4bdcc21f19f2541c75760de783d"
+    },
+    {
+      "repo": "site",
+      "message": "Merge pull request #31 from ansh3108/dependabot/npm_and_yarn/multi-edc94a0820",
+      "date": "2026-12-15T19:59:27.000+05:30",
+      "url": "https://github.com/ansh3108/site/commit/70584c48b594fcabe8051902b77610f3a1ea3c87"
+    },
+    {
+      "repo": "site",
+      "message": "Merge pull request #30 from ansh3108/dependabot/npm_and_yarn/flatted-3.6.1",
+      "date": "2026-12-15T19:58:53.000+05:30",
+      "url": "https://github.com/ansh3108/site/commit/381149fc3bfcf7402144b2944295dac1efb35ddf"
+    },
+    {
       "repo": "StaySync",
       "message": "Create static.yml",
       "date": "2026-12-14T11:16:00.000+05:30",
@@ -84,36 +114,6 @@
       "message": "chore: init",
       "date": "2026-12-14T11:14:37.000+05:30",
       "url": "https://github.com/ansh3108/StaySync/commit/a557b483268aa95c9befd1ab15ffb7c66c2bfe8a"
-    },
-    {
-      "repo": "Apeiron",
-      "message": "Merge pull request #6 from ansh3108/dependabot/npm_and_yarn/cross-spawn-7.1.2",
-      "date": "2026-12-14T09:54:56.000+05:30",
-      "url": "https://github.com/ansh3108/Apeiron/commit/a2d250fc4316610915a130233d1a48525ceeaac8"
-    },
-    {
-      "repo": "Zeno-Spire",
-      "message": "Merge pull request #13 from ansh3108/dependabot/npm_and_yarn/cross-spawn-7.1.2",
-      "date": "2026-12-14T09:54:32.000+05:30",
-      "url": "https://github.com/ansh3108/Zeno-Spire/commit/4eb984a296d5e74edd21ca33e17343a0bf9420be"
-    },
-    {
-      "repo": "Alchemize-Calculator",
-      "message": "Merge pull request #12 from ansh3108/dependabot/npm_and_yarn/cross-spawn-7.1.2",
-      "date": "2026-12-14T09:54:13.000+05:30",
-      "url": "https://github.com/ansh3108/Alchemize-Calculator/commit/f891b37af9f97a3027f6923ac643502b7fa76686"
-    },
-    {
-      "repo": "private-transfers",
-      "message": "Merge pull request #15 from ansh3108/dependabot/npm_and_yarn/cross-spawn-7.1.2",
-      "date": "2026-12-14T09:49:19.000+05:30",
-      "url": "https://github.com/ansh3108/private-transfers/commit/038885e43588a2c5ce65fffa74e3108cf2f85741"
-    },
-    {
-      "repo": "Mirai-Assignments",
-      "message": "Update index.html",
-      "date": "2026-12-03T23:23:29.000+05:30",
-      "url": "https://github.com/ansh3108/Mirai-Assignments/commit/f623fffbc0e5f3cfcd3cbe00ed806fad0482644d"
     }
   ],
   "contributions": [
@@ -1949,6 +1949,11 @@
     },
     {
       "date": "2026-12-15",
+      "count": 5,
+      "level": 2
+    },
+    {
+      "date": "2026-12-16",
       "count": 0,
       "level": 0
     }
