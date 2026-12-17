@@ -1,28 +1,28 @@
 {
-  "updatedAt": "2026-12-17T04:24:08.378Z",
+  "updatedAt": "2026-12-17T17:34:34.839Z",
   "profile": {
     "name": "Ansh Kumar",
     "login": "ansh3108",
     "avatar_url": "https://avatars.githubusercontent.com/u/115077985?v=4",
-    "public_repos": 251,
+    "public_repos": 252,
     "bio": "Solana & AI",
     "location": "Bengaluru, India"
   },
   "stats": {
     "stars": 25,
     "forks": 4,
-    "publicRepos": 251,
-    "totalContributions": 1120
+    "publicRepos": 252,
+    "totalContributions": 1122
   },
   "languages": [
     {
       "name": "JavaScript",
-      "percentage": 38.4,
+      "percentage": 38.2,
       "count": 86
     },
     {
       "name": "HTML",
-      "percentage": 18.8,
+      "percentage": 18.7,
       "count": 42
     },
     {
@@ -32,7 +32,7 @@
     },
     {
       "name": "Python",
-      "percentage": 8.5,
+      "percentage": 8.4,
       "count": 19
     },
     {
@@ -42,8 +42,8 @@
     },
     {
       "name": "Rust",
-      "percentage": 5.8,
-      "count": 13
+      "percentage": 6.2,
+      "count": 14
     },
     {
       "name": "Java",
@@ -67,6 +67,12 @@
     }
   ],
   "commits": [
+    {
+      "repo": "json-parser",
+      "message": "chore: init",
+      "date": "2026-12-17T22:56:49.000+05:30",
+      "url": "https://github.com/ansh3108/json-parser/commit/99f5be34541e9a3fb1a51bce81f554f8dfb0e966"
+    },
     {
       "repo": "site",
       "message": "Merge pull request #41 from ansh3108/dependabot/npm_and_yarn/js-yaml-4.3.3",
@@ -108,12 +114,6 @@
       "message": "Merge pull request #35 from ansh3108/dependabot/npm_and_yarn/nanoid-3.3.20",
       "date": "2026-12-16T19:32:47.000+05:30",
       "url": "https://github.com/ansh3108/site/commit/3b675fba0890c0cb1257014fd0c05014ad7ea477"
-    },
-    {
-      "repo": "site",
-      "message": "Merge pull request #33 from ansh3108/dependabot/npm_and_yarn/zod-4.6.6",
-      "date": "2026-12-15T20:03:42.000+05:30",
-      "url": "https://github.com/ansh3108/site/commit/af985ccc545c5589df4ffa5dc3e1a3cfebc2d8ca"
     }
   ],
   "contributions": [
@@ -1959,8 +1959,8 @@
     },
     {
       "date": "2026-12-17",
-      "count": 0,
-      "level": 0
+      "count": 2,
+      "level": 1
     }
   ]
 }
