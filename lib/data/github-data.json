@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T03:42:38.747Z",
+  "updatedAt": "2026-12-21T20:44:07.128Z",
   "profile": {
     "name": "Ansh Kumar",
     "login": "ansh3108",
@@ -12,7 +12,7 @@
     "stars": 25,
     "forks": 4,
     "publicRepos": 252,
-    "totalContributions": 1122
+    "totalContributions": 1124
   },
   "languages": [
     {
@@ -68,6 +68,18 @@
   ],
   "commits": [
     {
+      "repo": "site",
+      "message": "Merge pull request #43 from ansh3108/dependabot/npm_and_yarn/multi-ba4b83d50c",
+      "date": "2026-12-21T23:45:01.000+05:30",
+      "url": "https://github.com/ansh3108/site/commit/75da0f3a4cdada25309ec1729969e557f64a48a0"
+    },
+    {
+      "repo": "site",
+      "message": "Merge pull request #42 from ansh3108/dependabot/npm_and_yarn/humanfs/node-0.16.8",
+      "date": "2026-12-21T23:29:15.000+05:30",
+      "url": "https://github.com/ansh3108/site/commit/230ebf1f7104a75064570ec469938717fa4dab33"
+    },
+    {
       "repo": "json-parser",
       "message": "chore: init",
       "date": "2026-12-17T22:56:49.000+05:30",
@@ -102,18 +114,6 @@
       "message": "Merge pull request #40 from ansh3108/dependabot/npm_and_yarn/browserslist-4.29.6",
       "date": "2026-12-16T20:13:20.000+05:30",
       "url": "https://github.com/ansh3108/site/commit/8d6d83d1b1b74b2c9579132b3aa4c0f87bf4c4b2"
-    },
-    {
-      "repo": "site",
-      "message": "Merge pull request #37 from ansh3108/dependabot/npm_and_yarn/multi-1fe26c0b5b",
-      "date": "2026-12-16T19:33:06.000+05:30",
-      "url": "https://github.com/ansh3108/site/commit/46bb436a4cdd2769cceaa224299689d78dacc70e"
-    },
-    {
-      "repo": "site",
-      "message": "Merge pull request #35 from ansh3108/dependabot/npm_and_yarn/nanoid-3.3.20",
-      "date": "2026-12-16T19:32:47.000+05:30",
-      "url": "https://github.com/ansh3108/site/commit/3b675fba0890c0cb1257014fd0c05014ad7ea477"
     }
   ],
   "contributions": [
@@ -1944,8 +1944,8 @@
     },
     {
       "date": "2026-12-21",
-      "count": 0,
-      "level": 0
+      "count": 2,
+      "level": 1
     }
   ]
 }
