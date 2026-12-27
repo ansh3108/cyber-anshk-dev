@@ -1,7 +1,14 @@
-"use client";
-
 import { Printer, Layers, Briefcase } from "lucide-react";
 import { siteConfig } from "@/lib/config";
+import { PrintButton } from "@/components/print-button";
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "Resume",
+  description:
+    "Resume of Ansh Kumar — full-stack builder and hardware engineer based in Bengaluru, India. Skills, experience, and links.",
+  path: "/resume",
+});
 
 const SKILL_GROUPS = [
   {
@@ -46,13 +53,7 @@ export default function Resume() {
             <span>github.com/ansh3108</span>
           </div>
         </div>
-        <button
-          onClick={() => window.print()}
-          className="brutal brutal-press w-fit inline-flex items-center gap-2.5 px-5 py-3 bg-sun font-mono text-[11px] font-bold uppercase tracking-widest print:hidden"
-        >
-          <Printer size={16} strokeWidth={2.5} />
-          Print / Save as PDF
-        </button>
+        <PrintButton />
       </div>
 
       <div className="flex flex-col gap-10">
