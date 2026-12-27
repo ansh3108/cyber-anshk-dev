@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import {
   Inter,
   Instrument_Serif,
@@ -39,19 +39,41 @@ const archivoBlack = Archivo_Black({
   variable: "--font-archivo",
 });
 
+const DESCRIPTION =
+  "Full-stack builder, hardware hacker, engineer. CLI tools, circuits, and a frankly unreasonable amount of side-projects.";
+
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
-  title: "Ansh Kumar — anshk.tech",
-  description:
-    "Full-stack builder, hardware hacker, engineer. CLI tools, circuits, and a frankly unreasonable amount of side-projects.",
+  title: {
+    default: "Ansh Kumar — anshk.tech",
+    template: "%s — anshk.tech",
+  },
+  description: DESCRIPTION,
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
     title: "Ansh Kumar — anshk.tech",
-    description:
-      "Full-stack builder, hardware hacker, engineer. CLI tools, circuits, and a frankly unreasonable amount of side-projects.",
+    description: DESCRIPTION,
     url: siteConfig.url,
     siteName: "anshk.tech",
+    locale: "en_US",
     type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Ansh Kumar — anshk.tech",
+    description: DESCRIPTION,
+    creator: "@anshkdev",
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#FFF3DC" },
+    { media: "(prefers-color-scheme: dark)", color: "#241C13" },
+  ],
+  colorScheme: "light dark",
 };
 
 export default function RootLayout({

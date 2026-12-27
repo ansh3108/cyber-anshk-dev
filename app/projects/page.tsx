@@ -1,4 +1,12 @@
 import { ArrowUpRight } from "lucide-react";
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "Projects",
+  description:
+    "Hardware modules, developer tools, and experiments built by Ansh Kumar — USB hubs, NFC cards, Rust CLIs, and interactive web apps.",
+  path: "/projects",
+});
 
 const projects = [
   {
