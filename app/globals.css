@@ -172,3 +172,20 @@
     opacity: 0;
   }
 }
+
+/* Respect reduced-motion preferences for the page's signature animations.
+   !important is needed to beat Framer Motion's inline styles on .fade-in. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .fade-in {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .marquee-track {
+    animation: none !important;
+  }
+}

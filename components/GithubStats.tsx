@@ -1,53 +1,32 @@
-"use client";
-
-import { useState } from "react";
 import { Sticker } from "@/components/Sticker";
 import githubData from "@/lib/data/github-data.json";
-
-type Stats = {
-  stars: number;
-  forks: number;
-  languages: { name: string; percentage: number }[];
-};
 
 const BAR_COLORS = ["bg-acid", "bg-neon", "bg-sun", "bg-flamingo", "bg-grape"];
 
 export function GithubStats() {
-  const [stats] = useState<Stats>({
-    stars: githubData.stats.stars,
-    forks: githubData.stats.forks,
-    languages: githubData.languages,
-  });
-
-  if (!stats) {
-    return (
-      <div className="p-5 flex flex-col gap-4">
-        <div className="flex gap-4">
-          <div className="h-10 w-20 bg-ink/20 animate-pulse" />
-          <div className="h-10 w-20 bg-ink/20 animate-pulse" />
-        </div>
-        <div className="h-8 w-full bg-ink/10 animate-pulse" />
-        <div className="h-4 w-2/3 bg-ink/10 animate-pulse" />
-      </div>
-    );
-  }
-
   // One whole bar: top-5 language segments + an "Other" chip for the rest.
-  const top = stats.languages.slice(0, 5);
-  const otherPct = Math.max(0, Math.round(100 - top.reduce((sum, l) => sum + l.percentage, 0)));
+  const top = githubData.languages.slice(0, 5);
+  const otherPct = Math.max(
+    0,
+    Math.round(100 - top.reduce((sum, l) => sum + l.percentage, 0))
+  );
 
   return (
     <div className="p-5 flex flex-col gap-4 h-full justify-center">
       {/* Big numbers */}
       <div className="flex gap-3">
         <div className="flex-1 border-[3px] border-ink bg-surface shadow-[3px_3px_0_0_var(--color-ink)] px-3 py-2 -rotate-1">
-          <span className="block font-display text-2xl leading-none">{stats.stars}</span>
+          <span className="block font-display text-2xl leading-none">
+            {githubData.stats.stars}
+          </span>
           <span className="font-mono text-[9px] font-bold uppercase tracking-widest text-ink/50">
             stars
           </span>
         </div>
         <div className="flex-1 border-[3px] border-ink bg-surface shadow-[3px_3px_0_0_var(--color-ink)] px-3 py-2 rotate-1">
-          <span className="block font-display text-2xl leading-none">{stats.forks}</span>
+          <span className="block font-display text-2xl leading-none">
+            {githubData.stats.forks}
+          </span>
           <span className="font-mono text-[9px] font-bold uppercase tracking-widest text-ink/50">
             forks
           </span>

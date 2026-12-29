@@ -25,7 +25,7 @@ export function SidebarLeft() {
           <div className="relative">
             <div className="w-9 h-9 rounded-lg bg-zinc-900 border border-zinc-800 flex items-center justify-center relative z-10 overflow-hidden">
               <Image 
-                src="/Ansh.png" 
+                src="/Ansh.webp" 
                 alt="Ansh Kumar" 
                 fill 
                 className="object-cover"
@@ -62,7 +62,7 @@ export function SidebarLeft() {
           <div className="relative group cursor-target block outline-none">
             <div className="relative w-12 h-12 bg-zinc-900 rounded-2xl flex items-center justify-center border border-zinc-800 overflow-hidden shadow-none transition-all group-hover:border-[#9B8CFF]/50 group-hover:shadow-[0_0_15px_rgba(139,124,255,0.15)]">
               <Image 
-                src="/Ansh.png" 
+                src="/Ansh.webp" 
                 alt="Ansh Kumar" 
                 fill 
                 className="object-cover"

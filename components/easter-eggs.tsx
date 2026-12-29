@@ -13,6 +13,18 @@ export function EasterEggs() {
     ];
     let konamiIndex = 0;
 
+    const initOneko = () => {
+      // Skip the animated cat entirely for reduced-motion users.
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      if (document.getElementById("oneko-script")) return;
+      const script = document.createElement("script");
+      script.id = "oneko-script";
+      script.src = "/oneko.js";
+      // Vendored sprite lives in /public — point oneko at it explicitly.
+      script.dataset.cat = "/oneko.gif";
+      document.body.appendChild(script);
+    };
+
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === konamiCode[konamiIndex]) {
         konamiIndex++;
@@ -30,22 +42,10 @@ export function EasterEggs() {
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, []);
 
-  const initOneko = () => {
-    // A simplified oneko script loader
-    if (document.getElementById("oneko-script")) return;
-    const script = document.createElement("script");
-    script.id = "oneko-script";
-    script.src = "https://cdn.jsdelivr.net/gh/adryd325/oneko.js@main/oneko.js";
-    // Sprite: the script defaults to ./oneko.gif relative to the page,
-    // so point it at the sprite on the CDN explicitly.
-    script.dataset.cat = "https://cdn.jsdelivr.net/gh/adryd325/oneko.js@main/oneko.gif";
-    document.body.appendChild(script);
-  };
-
   return (
     <>
       {konamiActivated && (
-        <div className="fixed bottom-4 right-4 z-50 border-[3px] border-ink bg-sun px-3 py-1.5 font-mono text-[11px] font-bold uppercase tracking-widest shadow-[4px_4px_0_0_var(--color-ink)] rotate-2 animate-pulse">
+        <div className="fixed bottom-4 right-4 z-50 border-[3px] border-ink bg-sun px-3 py-1.5 font-mono text-[11px] font-bold uppercase tracking-widest shadow-[4px_4px_0_0_var(--color-ink)] rotate-2 animate-pulse motion-reduce:animate-none">
           Meow! 🐱
         </div>
       )}
