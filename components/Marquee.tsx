@@ -1,5 +1,3 @@
-"use client";
-
 interface MarqueeProps {
   items: string[];
   speed?: number;
@@ -21,7 +19,7 @@ export function Marquee({
       className={`overflow-hidden border-y-4 border-ink bg-grape py-2.5 ${className}`}
     >
       <div
-        className="flex w-max whitespace-nowrap"
+        className="marquee-track flex w-max whitespace-nowrap"
         style={{
           animation: `marquee ${speed}s linear infinite`,
           animationDirection: direction,

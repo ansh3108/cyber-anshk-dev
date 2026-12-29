@@ -1,31 +1,16 @@
-"use client";
-
-import * as React from "react";
-import { motion } from "motion/react";
+import type { ReactNode } from "react";
 import Image from "next/image";
 import { siteConfig } from "@/lib/config";
 import { ArrowUpRight } from "lucide-react";
-import { ActivityCalendar } from "react-activity-calendar";
 import githubData from "@/lib/data/github-data.json";
 import { TechBadge, getTechIcon } from "@/components/tech-icon";
 import { Sticker } from "@/components/Sticker";
 import { Marquee } from "@/components/Marquee";
+import { FadeIn } from "@/components/fade-in";
+import { ActivityCalendar } from "@/components/activity-calendar";
 import { GithubStats } from "@/components/GithubStats";
 import { RecentCommits } from "@/components/RecentCommits";
 import { BengaluruMap } from "@/components/BengaluruMap";
-
-// Minimal fade up for sections
-const FadeIn = ({ children, delay = 0, className = "" }: { children: React.ReactNode; delay?: number, className?: string }) => (
-  <motion.div
-    initial={{ opacity: 0, y: 18 }}
-    whileInView={{ opacity: 1, y: 0 }}
-    viewport={{ once: true, margin: "0px" }}
-    transition={{ duration: 0.7, delay, ease: [0.16, 1, 0.3, 1] }}
-    className={className}
-  >
-    {children}
-  </motion.div>
-);
 
 // Section scaffold: rotated number chip, display title, accent underline
 const SectionLayout = ({
@@ -38,7 +23,7 @@ const SectionLayout = ({
   index: string;
   title: string;
   accent: string;
-  children: React.ReactNode;
+  children: ReactNode;
   id: string;
 }) => (
   <section id={id} className="scroll-mt-28 w-full pt-28 md:pt-36">
@@ -158,12 +143,13 @@ export default function Home() {
                   shipping since 2022
                 </Sticker>
                 <Image
-                  src="/Ansh.png"
+                  src="/Ansh.webp"
                   alt="Ansh Kumar"
-                  width={600}
-                  height={600}
+                  width={1254}
+                  height={1254}
+                  sizes="(min-width: 768px) 224px, 176px"
+                  preload
                   className="w-44 md:w-56 aspect-square object-cover border-[3px] border-ink"
-                  priority
                 />
                 <p className="mt-3 text-center font-mono text-[10px] uppercase tracking-widest text-ink/60">
                   ansh, probably debugging
@@ -435,18 +421,7 @@ export default function Home() {
                 {/* Vector trick: the calendar's own SVG stretches to 100% width,
                     so the whole year is always visible — no horizontal scroll. */}
                 <div className="w-full [&_svg]:w-full [&_svg]:h-auto [&_svg]:min-w-0">
-                  <ActivityCalendar
-                    data={githubData.contributions}
-                    colorScheme="light"
-                    fontSize={12}
-                    blockRadius={1}
-                    showColorLegend={false}
-                    showTotalCount={false}
-                    theme={{
-                      light: ["#C9BFA8", "#C5F06E", "#93E03A", "#4FCB2F", "#1F7A33"],
-                      dark: ["#C9BFA8", "#C5F06E", "#93E03A", "#4FCB2F", "#1F7A33"],
-                    }}
-                  />
+                  <ActivityCalendar data={githubData.contributions} />
                 </div>
               </div>
             </div>
